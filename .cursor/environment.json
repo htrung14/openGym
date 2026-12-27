@@ -1,6 +1,8 @@
 {
   "platform": "macos",
-  "macos": { "xcode": "26.6" },
-  "baseInstall": "command -v node >/dev/null || brew install node; command -v pod >/dev/null || brew install cocoapods",
-  "install": "cd frontend && npm ci && npm run build:mobile"
+  "macos": {
+    "xcode": "26.6"
+  },
+  "baseInstall": "bash /agent/repos/openGym/.cursor/macos-base-install.sh",
+  "install": "bash /agent/repos/openGym/.cursor/macos-install.sh"
 }
